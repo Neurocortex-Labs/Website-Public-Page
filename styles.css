@@ -70,17 +70,22 @@ textarea {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  font-weight: 800;
+  font-weight: 600;
+  letter-spacing: -0.025em;
 }
 
-.brand-mark {
-  display: grid;
-  width: 34px;
-  height: 34px;
-  place-items: center;
-  border: 2px solid currentColor;
-  border-radius: 8px;
+.brand-wordmark {
+  display: inline-block;
+  color: #111111;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  text-transform: none;
+  white-space: nowrap;
+  font-kerning: normal;
+  font-variant-ligatures: none;
 }
 
 .site-nav {
@@ -1057,22 +1062,24 @@ body {
 .brand {
   position: absolute;
   left: clamp(18px, 5vw, 64px);
-  gap: 8px;
-  font-size: 0.82rem;
+  font-size: 0.88rem;
   font-weight: 600;
 }
 
-.brand-mark {
-  width: 22px;
-  height: 22px;
-  border-width: 1px;
-  border-radius: 50%;
-  font-size: 0.78rem;
+.brand-wordmark {
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  text-transform: none;
+  white-space: nowrap;
+  font-kerning: normal;
+  font-variant-ligatures: none;
 }
 
 .site-nav {
   gap: clamp(20px, 4vw, 42px);
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   font-weight: 500;
   letter-spacing: 0;
 }
@@ -1118,10 +1125,20 @@ h3 {
 
 .eyebrow {
   color: var(--blue);
-  font-size: 0.82rem;
+  font-size: 1.02rem;
   font-weight: 600;
-  letter-spacing: 0;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
   text-transform: none;
+}
+
+.section-heading .eyebrow,
+.contact-copy .eyebrow,
+.page-hero .eyebrow,
+.company-hero .eyebrow,
+.careers-hero .eyebrow,
+.careers-cta .eyebrow {
+  margin-bottom: 16px;
 }
 
 .hero {
@@ -1245,6 +1262,8 @@ h3 {
 .timeline span {
   color: var(--blue);
   font-weight: 600;
+  font-size: 0.98rem;
+  line-height: 1.3;
 }
 
 .platform {
@@ -1328,6 +1347,276 @@ h3 {
   margin-top: 10px;
   color: var(--muted);
   text-align: left;
+}
+
+.product-spotlight-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.product-spotlight,
+.product-board-card {
+  display: grid;
+  gap: 24px;
+  overflow: hidden;
+  border-radius: 28px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(29, 29, 31, 0.06);
+}
+
+.product-spotlight {
+  min-height: 420px;
+  padding: 30px;
+}
+
+.product-spotlight-wide {
+  grid-column: 1 / -1;
+  grid-template-columns: minmax(280px, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  min-height: 500px;
+}
+
+.product-visual,
+.product-board-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.product-spotlight-copy,
+.product-board-copy {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+}
+
+.product-kicker {
+  margin: 0;
+  color: var(--blue);
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.product-spotlight-copy h3,
+.product-board-copy h3 {
+  font-size: clamp(1.85rem, 3vw, 3rem);
+  line-height: 1.02;
+}
+
+.product-spotlight-copy p,
+.product-board-copy p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.product-feature-list {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.grocery-visual {
+  min-height: 100%;
+  padding: 28px;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(90, 200, 250, 0.35), transparent 28%),
+    linear-gradient(145deg, #f6fbff 0%, #eef5ff 52%, #f9fafc 100%);
+}
+
+.scanner-phone {
+  width: min(100%, 260px);
+  padding: 14px;
+  border-radius: 30px;
+  background: linear-gradient(180deg, #1f2330, #0e1017);
+  box-shadow: 0 24px 34px rgba(10, 21, 44, 0.18);
+}
+
+.scanner-screen {
+  display: grid;
+  gap: 12px;
+  min-height: 300px;
+  border-radius: 20px;
+  padding: 18px;
+  background: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);
+}
+
+.scanner-screen span,
+.listing-window span,
+.metric-pill,
+.vision-visual p {
+  display: inline-flex;
+  width: fit-content;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(0, 102, 204, 0.08);
+  color: var(--blue);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.scanner-screen strong,
+.listing-window strong {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1;
+}
+
+.scanner-screen ul {
+  display: grid;
+  gap: 10px;
+  margin: auto 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.scanner-screen li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #eef4ff;
+  color: #24427c;
+  font-weight: 600;
+}
+
+.grocery-items {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  display: grid;
+  gap: 10px;
+}
+
+.grocery-items span {
+  width: fit-content;
+  margin-left: auto;
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #29404d;
+  box-shadow: 0 10px 20px rgba(29, 29, 31, 0.08);
+}
+
+.token-visual,
+.vision-visual,
+.sublease-visual {
+  min-height: 220px;
+  padding: 26px;
+}
+
+.token-visual {
+  display: grid;
+  align-content: space-between;
+  background: linear-gradient(160deg, #f4f7ff 0%, #ebf4ff 100%);
+}
+
+.metric-pill {
+  background: rgba(10, 132, 255, 0.12);
+}
+
+.bar-cluster {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  align-items: end;
+  min-height: 150px;
+}
+
+.bar-cluster i {
+  display: block;
+  border-radius: 16px 16px 0 0;
+  background: linear-gradient(180deg, #5ac8fa 0%, #06c 100%);
+}
+
+.bar-cluster i:nth-child(1) {
+  height: 38%;
+}
+
+.bar-cluster i:nth-child(2) {
+  height: 72%;
+}
+
+.bar-cluster i:nth-child(3) {
+  height: 54%;
+}
+
+.bar-cluster i:nth-child(4) {
+  height: 88%;
+}
+
+.vision-visual {
+  display: grid;
+  align-content: space-between;
+  background: linear-gradient(135deg, #f5f5f7 0%, #e9edf5 100%);
+}
+
+.vision-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.vision-grid span {
+  display: block;
+  min-height: 82px;
+  border-radius: 18px;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0)),
+    linear-gradient(140deg, #29313d 0%, #4d6175 100%);
+}
+
+.sublease-visual {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(140deg, #fef9f2 0%, #f6efe3 100%);
+}
+
+.listing-window {
+  width: min(100%, 320px);
+  display: grid;
+  gap: 10px;
+  border-radius: 24px;
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 18px 28px rgba(91, 75, 39, 0.1);
+}
+
+.listing-window p {
+  margin: 0;
+  color: #755f39;
+}
+
+.product-board {
+  display: grid;
+  gap: 16px;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.product-board-card {
+  padding: 26px;
+}
+
+.product-board-feature {
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 0.9fr);
+  align-items: center;
+  min-height: 420px;
+}
+
+.product-board-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.product-board-grid .product-board-card {
+  align-content: start;
 }
 
 .case-grid,
@@ -1425,7 +1714,13 @@ h3 {
 
 .career-jump a {
   color: rgba(29, 29, 31, 0.78);
+  font-size: 0.92rem;
   font-weight: 500;
+}
+
+.career-notices a {
+  font-size: 0.96rem;
+  letter-spacing: -0.01em;
 }
 
 .careers-culture,
@@ -1451,6 +1746,10 @@ h3 {
 .careers-cta h2 {
   margin-right: auto;
   margin-left: auto;
+}
+
+.career-info-section {
+  background: #fbfbfd;
 }
 
 .contact {
@@ -1549,6 +1848,10 @@ h3 {
   .platform,
   .contact,
   .hero,
+  .product-spotlight-grid,
+  .product-spotlight-wide,
+  .product-board-feature,
+  .product-board-grid,
   .split-section,
   .company-hero,
   .capability-grid,
@@ -1565,6 +1868,16 @@ h3 {
 
   .project-flow .project-card:nth-child(even) img {
     order: 0;
+  }
+
+  .product-spotlight,
+  .product-board-card {
+    min-height: 0;
+  }
+
+  .grocery-items {
+    position: static;
+    margin-top: 18px;
   }
 
   .hero-showcase {
@@ -1622,6 +1935,26 @@ h3 {
 
   .project-card img {
     height: 210px;
+  }
+
+  .product-spotlight,
+  .product-board-card {
+    padding: 22px;
+    border-radius: 24px;
+  }
+
+  .product-visual,
+  .product-board-media,
+  .listing-window,
+  .scanner-phone,
+  .scanner-screen {
+    border-radius: 20px;
+  }
+
+  .token-visual,
+  .vision-visual,
+  .sublease-visual {
+    min-height: 190px;
   }
 
   .hero-showcase {

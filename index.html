@@ -12,8 +12,7 @@
   <body>
     <header class="site-header" data-header>
       <a class="brand" href="index.html" aria-label="Neurocortex Labs home">
-        <span class="brand-mark" aria-hidden="true">N</span>
-        <span>Neurocortex Labs</span>
+        <span class="brand-wordmark">Neurocortex Labs</span>
       </a>
 
       <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
@@ -22,10 +21,10 @@
       </button>
 
       <nav class="site-nav" aria-label="Primary navigation" data-nav>
-        <a href="products.html">products</a>
-        <a href="about.html">about</a>
-        <a href="careers.html">careers</a>
-        <a href="contact.html">contact</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="careers.html">Careers</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </header>
 
@@ -68,7 +67,7 @@
 
       <section class="section intro" aria-labelledby="work-title">
         <div class="section-heading">
-          <p class="eyebrow">Built to become infrastructure</p>
+          <p class="eyebrow">Built to Become Infrastructure</p>
           <h2 id="work-title">Slogans are easy. Systems that hold up are the product.</h2>
         </div>
         <div class="intro-grid">
@@ -92,7 +91,7 @@
 
       <section class="section platform" aria-labelledby="platform-title">
         <div class="platform-copy">
-          <p class="eyebrow">Technology showcase</p>
+          <p class="eyebrow">Technology Showcase</p>
           <h2 id="platform-title">A brighter stack for adaptive software.</h2>
           <p>
             Neurocortex Labs blends retrieval, agentic tools, product design, and evaluation into one calm interface for high-leverage work.
@@ -114,76 +113,84 @@
 
       <section class="section products" aria-labelledby="projects-title">
         <div class="section-heading">
-          <p class="eyebrow">products</p>
+          <p class="eyebrow">Products</p>
           <h2 id="projects-title">Focused tools for the work AI makes possible.</h2>
         </div>
-        <div class="project-flow">
-          <article class="project-card reveal-card">
-            <img
-              src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80"
-              alt="Financial charts and calculator on a desk"
-            >
-            <div class="project-content">
-              <h3>AI API token price optimizer</h3>
-              <p>
-                Compare model usage, prompt patterns, routing choices, and provider pricing to lower token spend without losing answer quality.
-              </p>
-              <ul>
-                <li>Usage analysis across prompts and workloads</li>
-                <li>Model routing recommendations by task type</li>
-                <li>Cost projections before production changes</li>
-              </ul>
+        <div class="product-spotlight-grid">
+          <article class="product-spotlight reveal-card product-spotlight-wide product-spotlight-grocery">
+            <div class="product-visual grocery-visual" aria-hidden="true">
+              <div class="scanner-phone">
+                <div class="scanner-screen">
+                  <span>Receipt scan complete</span>
+                  <strong>$84.27</strong>
+                  <ul>
+                    <li>Produce</li>
+                    <li>Dairy</li>
+                    <li>Frozen</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="grocery-items">
+                <span>Avocados</span>
+                <span>Greek yogurt</span>
+                <span>Blueberries</span>
+                <span>Pasta</span>
+              </div>
             </div>
-          </article>
-          <article class="project-card reveal-card">
-            <img
-              src="https://images.unsplash.com/photo-1601599963565-b7ba29c8f7ef?auto=format&fit=crop&w=1200&q=80"
-              alt="Printed grocery receipt on a table with fresh produce"
-            >
-            <div class="project-content">
+            <div class="product-spotlight-copy">
+              <p class="product-kicker">Household AI</p>
               <h3>Grocery receipt scanner</h3>
               <p>
-                Turn grocery receipts into structured item lists, categories, totals, and shopping insights from a quick camera capture.
+                Turn crumpled grocery receipts into a clean household ledger with itemized spend, smart categories, and useful weekly trends.
               </p>
-              <ul>
+              <ul class="product-feature-list">
                 <li>Receipt OCR with item-level cleanup</li>
                 <li>Automatic grocery category detection</li>
                 <li>Spend summaries for household tracking</li>
               </ul>
             </div>
           </article>
-          <article class="project-card reveal-card">
-            <img
-              src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80"
-              alt="Industrial warehouse aisle with automated equipment"
-            >
-            <div class="project-content">
-              <h3>OpenCV warehouse rodent detector</h3>
-              <p>
-                Monitor warehouse camera feeds for rodent activity using computer vision, motion cues, and alert workflows for facilities teams.
-              </p>
-              <ul>
-                <li>OpenCV detection pipeline for live or recorded footage</li>
-                <li>Zone-based monitoring for storage and loading areas</li>
-                <li>Alert-ready event logs with image evidence</li>
-              </ul>
+
+          <article class="product-spotlight reveal-card product-spotlight-token">
+            <div class="product-visual token-visual" aria-hidden="true">
+              <div class="metric-pill">Token spend down 18%</div>
+              <div class="bar-cluster">
+                <i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+            <div class="product-spotlight-copy">
+              <p class="product-kicker">Ops Intelligence</p>
+              <h3>AI API token price optimizer</h3>
+              <p>Compare model usage, routing choices, and provider pricing before production spend gets away from you.</p>
             </div>
           </article>
-          <article class="project-card reveal-card">
-            <img
-              src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1200&q=80"
-              alt="Modern apartment building with balconies"
-            >
-            <div class="project-content">
+
+          <article class="product-spotlight reveal-card product-spotlight-vision">
+            <div class="product-visual vision-visual" aria-hidden="true">
+              <div class="vision-grid">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <p>Zone alert triggered</p>
+            </div>
+            <div class="product-spotlight-copy">
+              <p class="product-kicker">Computer Vision</p>
+              <h3>OpenCV warehouse rodent detector</h3>
+              <p>Monitor warehouse feeds with zone-aware detection, event logging, and alerts that help facilities teams respond faster.</p>
+            </div>
+          </article>
+
+          <article class="product-spotlight reveal-card product-spotlight-sublease">
+            <div class="product-visual sublease-visual" aria-hidden="true">
+              <div class="listing-window">
+                <span>Sublease live</span>
+                <strong>2 bed · $1,850</strong>
+                <p>West Loop</p>
+              </div>
+            </div>
+            <div class="product-spotlight-copy">
+              <p class="product-kicker">Marketplace</p>
               <h3>Sublease marketplace website</h3>
-              <p>
-                A polished marketplace experience for listing, discovering, and managing short-term subleases with trust-centered details.
-              </p>
-              <ul>
-                <li>Searchable listings with pricing, dates, and amenities</li>
-                <li>Inquiry flow for renters and listing owners</li>
-                <li>Responsive pages designed for fast comparison</li>
-              </ul>
+              <p>A polished marketplace for browsing, comparing, and managing short-term listings with clearer trust signals.</p>
             </div>
           </article>
         </div>
@@ -191,7 +198,7 @@
 
       <section class="section cases" aria-labelledby="cases-title">
         <div class="section-heading">
-          <p class="eyebrow">Use cases</p>
+          <p class="eyebrow">Use Cases</p>
           <h2 id="cases-title">AI work that survives contact with reality.</h2>
         </div>
         <div class="case-grid">
@@ -230,7 +237,7 @@
 
       <section class="section contact" aria-labelledby="contact-title">
         <div class="contact-copy">
-          <p class="eyebrow">Let's build</p>
+          <p class="eyebrow">Let's Build</p>
           <h2 id="contact-title">Bring a hard problem. Leave with a working path.</h2>
           <p>
             Tell us where your team is blocked, what data matters, and what a useful AI system should change.
@@ -257,7 +264,6 @@
 
     <footer class="site-footer">
       <p>Neurocortex Labs</p>
-      <a href="mailto:hello@neurocortexlabs.com">hello@neurocortexlabs.com</a>
     </footer>
 
     <script src="script.js"></script>
